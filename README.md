@@ -24,6 +24,16 @@ An Indian wedding is not one event with one guest list. Nani comes for everythin
 
 Invitesaathi turns the card into a small website. It opens with its own moment on the phone, shows each family only their functions, and collects their reply. No app to install.
 
+## How it works
+
+| Step | What you do | What happens |
+|---|---|---|
+| 1. Pick | Open the live demos and choose the one that feels like your family | Each design shows the way your guests will see it |
+| 2. Fill | Add names, dates, venues, photos and music | The invite updates as you type |
+| 3. Send | Give each family its own link on WhatsApp | You see who opened it and who is coming |
+
+You can build the whole invite without paying. You pay only when you want it to go live.
+
 ## Features
 
 | | |
@@ -38,6 +48,52 @@ Invitesaathi turns the card into a small website. It opens with its own moment o
 | **Your photos and music** | Make it sound and look like your story |
 | **Wishes wall and QR card** | Blessings in one place, and a QR for the printed card |
 | **Free to try** | Build and preview for free. [One-time pricing](https://invitesaathi.com/pricing), no yearly fee |
+
+## What a guest sees
+
+No app, no account, no payment. A guest taps the link and the invite opens on their phone.
+
+| Moment | What happens |
+|---|---|
+| **A cover that opens** | Doors, wax seals, curtains and envelopes. One tap and the celebration begins |
+| **Save the date** | Scratch the card to reveal the date |
+| **Countdown** | Every visit shows how close the day is |
+| **Music** | Plays after the tap, never on its own, and mute stays in view |
+| **Venue and map** | Each function has its time, venue and a directions button |
+| **Names in your script** | English and Hindi, so elders can read it easily |
+| **Reply** | Yes, no or maybe for each function, with adults, children and food choice |
+
+If the venue changes, you change it once. Every family sees the new venue on the link they already have.
+
+## What the couple gets
+
+| | |
+|---|---|
+| **One guest list** | Add families one by one, or import from Excel or CSV |
+| **Link status** | Not sent, sent, opened or answered, for every family |
+| **Headcount per function** | The numbers your caterer and venue ask for |
+| **Food counts** | Veg, Jain, no onion-garlic and non-veg |
+| **Group links** | One link for a WhatsApp group, for example office friends invited to the reception |
+| **Private functions** | Shown only to the families you pick |
+| **Guest PIN** | An optional 4 digit PIN for your guests |
+| **New link anytime** | The old one stops working and the replies move across |
+
+## Two families, one wedding
+
+The bride side and the groom side can each have a website, with their own functions, dates and venues. Both work from one guest list, so the same phone number on both lists is caught.
+
+## The whole family can help
+
+Invite people by phone number or email and give each one a role.
+
+| Role | For |
+|---|---|
+| Co-owner | Your partner or a parent |
+| Editor | The one who adds photos and words |
+| Guest manager | Whoever chases the replies, without touching the design |
+| Viewer | Someone who only wants to watch |
+
+You can see when someone is editing a section, so two people never overwrite each other.
 
 ## Screenshots
 
@@ -62,6 +118,40 @@ Invitesaathi turns the card into a small website. It opens with its own moment o
 </tr>
 </table>
 
+## Find your design
+
+There are 175 designs in the catalogue. They open for editing one by one.
+
+| By culture | Designs |
+|---|---|
+| Hindu | 63 |
+| Muslim | 21 |
+| Rajasthani | 17 |
+| South Indian | 16 |
+| Sikh and Punjabi | 7 |
+| Christian | 3 |
+| Destination | 6 |
+| Modern, for every couple | 95 |
+
+| By how it opens | Designs |
+|---|---|
+| Scene and walk-through | 61 |
+| Doors and gates | 52 |
+| Card and book | 31 |
+| Envelope and seal | 21 |
+| Curtain and stage | 10 |
+
+| By colour | Designs |
+|---|---|
+| Gold and ivory | 62 |
+| Pink and blush | 27 |
+| Red and maroon | 24 |
+| Blue and teal | 17 |
+| Green | 13 |
+| Dark and moody | 13 |
+
+Some designs sit in more than one group. [Browse all categories](https://invitesaathi.com/categories).
+
 ## Make an invite by just asking
 
 Invitesaathi is an [AI wedding invitation maker](https://invitesaathi.com/ai-wedding-invitation-maker) you can use from inside Claude or ChatGPT:
@@ -73,6 +163,14 @@ You get a link to a filled invitation. Check it, change anything, and publish on
 Find it in the [Claude directory](https://claude.ai/directory/invitesaathi), or follow the [setup for Claude, ChatGPT and coding tools](https://invitesaathi.com/connect). There are also [wedding invitation prompts to copy](https://invitesaathi.com/wedding-invitation-prompts). The connector address is `https://invitesaathi.com/mcp`.
 
 ![Using Invitesaathi from Claude and ChatGPT](screenshots/assistant.jpg)
+
+## Share it on WhatsApp
+
+A picture of a card cannot collect replies. A link can. Here is a message you can copy:
+
+> Namaste Mama ji, with the blessings of our families, we are happy to invite you to the wedding of Rohan and Meera. Please open your invitation here and tell us which functions you can attend.
+
+More in the [WhatsApp wedding invitation guide](https://invitesaathi.com/whatsapp-wedding-invitation).
 
 ## The big picture
 
@@ -104,6 +202,39 @@ journey
 ## Also free to use
 
 The [free wedding invitation website](https://invitesaathi.com/free-wedding-invitation-website) page shows what you get without paying, and [categories](https://invitesaathi.com/categories) lets you browse by style. For WhatsApp text, copy from these [Indian wedding invitation messages](https://github.com/maisachinsharmahu/indian-wedding-invitation-messages).
+
+## Free and live
+
+| Free, to try | Live |
+|---|---|
+| Build and preview the whole invite | Your own address, like `your-name.invitesaathi.com` |
+| Up to 3 functions and 5 added sections | A personal link for every family |
+| Sample photos and song | Your own photos and music |
+| Private preview for 24 hours | Real replies and headcounts |
+| Small Invitesaathi badge | No badge |
+
+Pay once with no yearly fee, or pay by the day for a short event. Current prices are on the [price page](https://invitesaathi.com/pricing).
+
+## Questions people ask
+
+**Do guests need to install anything?**
+No. The invite opens in the phone browser.
+
+**Do I need a card to start?**
+No. You can build your invite and look at every section for free.
+
+**Will a forwarded link show my other functions?**
+No. It shows only what that family was invited to.
+
+**Can I add the second side later?**
+Yes. Your first website and its guest list stay as they are.
+
+**Which languages work?**
+English and Hindi today, with names in a second script. Other Indian languages are not available yet.
+
+## The story
+
+It started with one wedding in the family. The first invite website was made for them, and then the same idea was made ready for every family. [Read the story](https://invitesaathi.com/our-story).
 
 ## About
 
