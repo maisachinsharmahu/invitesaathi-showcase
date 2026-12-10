@@ -28,16 +28,16 @@ Invitesaathi turns the card into a small website. It opens with its own moment o
 
 | | |
 |---|---|
-| 🎬 **Invites with an opening moment** | Doors swing open, envelopes unseal, a wedding "call" rings. 175 designs in the [design gallery](https://invitesaathi.com/designs), opening one by one |
-| ✍️ **Live editor** | Type names, dates and venues and watch the invite change. Tap text on the invite to edit it |
-| 👨‍👩‍👧 **A personal link per family** | Each family is greeted by name and sees only the functions they are invited to |
-| ✅ **RSVP per function** | Yes, no or maybe, with headcount and food choice |
-| 👀 **Who opened, who replied** | Replace any link that travels too far |
-| 🤝 **Bride side and groom side** | Two websites for one wedding, one shared guest book |
-| 🧑‍🤝‍🧑 **Family can help** | Invite people to manage the wedding with you |
-| 🖼️ **Your photos and music** | Make it sound and look like your story |
-| 💌 **Wishes wall and QR card** | Blessings in one place, and a QR for the printed card |
-| 💸 **Free to try** | Build and preview for free. [One-time pricing](https://invitesaathi.com/pricing), no yearly fee |
+| **Invites with an opening moment** | Doors swing open, envelopes unseal, a wedding "call" rings. 175 designs in the [design gallery](https://invitesaathi.com/designs), opening one by one |
+| **Live editor** | Type names, dates and venues and watch the invite change. Tap text on the invite to edit it |
+| **A personal link per family** | Each family is greeted by name and sees only the functions they are invited to |
+| **RSVP per function** | Yes, no or maybe, with headcount and food choice |
+| **Who opened, who replied** | Replace any link that travels too far |
+| **Bride side and groom side** | Two websites for one wedding, one shared guest book |
+| **Family can help** | Invite people to manage the wedding with you |
+| **Your photos and music** | Make it sound and look like your story |
+| **Wishes wall and QR card** | Blessings in one place, and a QR for the printed card |
+| **Free to try** | Build and preview for free. [One-time pricing](https://invitesaathi.com/pricing), no yearly fee |
 
 ## Screenshots
 
@@ -62,7 +62,7 @@ Invitesaathi turns the card into a small website. It opens with its own moment o
 </tr>
 </table>
 
-## 🤖 Make an invite by just asking
+## Make an invite by just asking
 
 Invitesaathi is an [AI wedding invitation maker](https://invitesaathi.com/ai-wedding-invitation-maker) you can use from inside Claude or ChatGPT:
 
@@ -70,10 +70,7 @@ Invitesaathi is an [AI wedding invitation maker](https://invitesaathi.com/ai-wed
 
 You get a link to a filled invitation. Check it, change anything, and publish only when you are happy.
 
-- [Claude directory listing](https://claude.ai/directory/invitesaathi)
-- [Setup for Claude, ChatGPT and coding tools](https://invitesaathi.com/connect)
-- [Wedding invitation prompts to copy](https://invitesaathi.com/wedding-invitation-prompts)
-- Connector address: `https://invitesaathi.com/mcp`
+Find it in the [Claude directory](https://claude.ai/directory/invitesaathi), or follow the [setup for Claude, ChatGPT and coding tools](https://invitesaathi.com/connect). There are also [wedding invitation prompts to copy](https://invitesaathi.com/wedding-invitation-prompts). The connector address is `https://invitesaathi.com/mcp`.
 
 ![Using Invitesaathi from Claude and ChatGPT](screenshots/assistant.jpg)
 
@@ -106,9 +103,7 @@ journey
 
 ## Also free to use
 
-- [Free wedding invitation website](https://invitesaathi.com/free-wedding-invitation-website): what you get without paying
-- [Wedding invitation categories](https://invitesaathi.com/categories): browse by style
-- [Indian wedding invitation messages](https://github.com/maisachinsharmahu/indian-wedding-invitation-messages): copy and paste for WhatsApp
+The [free wedding invitation website](https://invitesaathi.com/free-wedding-invitation-website) page shows what you get without paying, and [categories](https://invitesaathi.com/categories) lets you browse by style. For WhatsApp text, copy from these [Indian wedding invitation messages](https://github.com/maisachinsharmahu/indian-wedding-invitation-messages).
 
 ## About
 
@@ -116,4 +111,4 @@ Built by [Sachin Sharma](https://github.com/maisachinsharmahu). This repository 
 
 **All rights reserved.** The name, designs, screenshots and application are proprietary.
 
-<p align="center"><a href="https://invitesaathi.com"><b>→ Make your wedding invitation on invitesaathi.com</b></a></p>
+<p align="center"><a href="https://invitesaathi.com"><b>Make your wedding invitation on invitesaathi.com</b></a></p>
