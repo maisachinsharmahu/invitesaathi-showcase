@@ -160,7 +160,7 @@ Invitesaathi is an [AI wedding invitation maker](https://invitesaathi.com/ai-wed
 
 You get a link to a filled invitation. Check it, change anything, and publish only when you are happy.
 
-Find it in the [Claude directory](https://claude.ai/directory/invitesaathi), or follow the [setup for Claude, ChatGPT and coding tools](https://invitesaathi.com/connect). There are also [wedding invitation prompts to copy](https://invitesaathi.com/wedding-invitation-prompts). The connector address is `https://invitesaathi.com/mcp`.
+Find it in the [Claude directory](https://claude.ai/directory/invitesaathi), or follow the [setup for Claude, ChatGPT and coding tools](https://invitesaathi.com/connect). There are also [wedding invitation prompts to copy](https://invitesaathi.com/wedding-invitation-prompts). The connector address is <https://invitesaathi.com/mcp>.
 
 ![Using Invitesaathi from Claude and ChatGPT](screenshots/assistant.jpg)
 
