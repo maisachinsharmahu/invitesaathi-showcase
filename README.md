@@ -7,6 +7,8 @@
 <p align="center"><b>One wedding. A personal invite for every family.</b><br/>
 <a href="https://invitesaathi.com">Wedding invitation websites for Indian weddings</a>, with RSVP for every function, made in India.</p>
 
+<p align="center">A <b>digital wedding invitation</b> and <b>online shaadi card maker</b> for Haldi, Mehendi, Sangeet, wedding and reception.</p>
+
 <p align="center">
   <a href="https://invitesaathi.com"><img src="https://img.shields.io/badge/Live-invitesaathi.com-8C1537?style=for-the-badge" alt="Live website" /></a>
   <a href="https://invitesaathi.com/designs"><img src="https://img.shields.io/badge/Designs-175-E8336D?style=for-the-badge" alt="175 designs" /></a>
@@ -152,15 +154,33 @@ There are 175 designs in the catalogue. They open for editing one by one.
 
 Some designs sit in more than one group. [Browse all categories](https://invitesaathi.com/categories).
 
-## Make an invite by just asking
+## Make an invite by just asking: the MCP connector
 
-Invitesaathi is an [AI wedding invitation maker](https://invitesaathi.com/ai-wedding-invitation-maker) you can use from inside Claude or ChatGPT:
+Invitesaathi is an [AI wedding invitation maker](https://invitesaathi.com/ai-wedding-invitation-maker) with its own **MCP (Model Context Protocol) connector**, so you can create an Indian wedding invitation website from inside Claude, ChatGPT or a coding tool.
 
-> *"Make a wedding invite for Priya and Rahul on 14 February 2027 at Jaipur."*
+> *"Make a wedding invite for Priya and Rahul on 14 February 2027 at Jaipur. It is from the groom's side."*
 
 You get a link to a filled invitation. Check it, change anything, and publish only when you are happy.
 
-Find it in the [Claude directory](https://claude.ai/directory/invitesaathi), or follow the [setup for Claude, ChatGPT and coding tools](https://invitesaathi.com/connect). There are also [wedding invitation prompts to copy](https://invitesaathi.com/wedding-invitation-prompts). The connector address is <https://invitesaathi.com/mcp>.
+| Connector | Details |
+|---|---|
+| **Address** | <https://invitesaathi.com/mcp> |
+| **Sign in** | Not needed to use the tools |
+| **Claude** | [Open it in the Claude directory](https://claude.ai/directory/invitesaathi) |
+| **ChatGPT and coding tools** | [Setup steps](https://invitesaathi.com/connect) |
+| **MCP Registry name** | `com.invitesaathi/invitesaathi` |
+
+### What the assistant can do
+
+| Ask for | What you get |
+|---|---|
+| The designs you can use | Designs that are open for editing today, starting with Shaadi Call, the invite that rings like a phone call |
+| The words a design uses | Every line you can change, so nothing is left as sample text |
+| A filled draft | Names, family side, dates, times, venues and your own wording, opened as a ready invitation |
+
+The assistant never publishes or sends anything. It only prepares a draft that you review. The details travel in your private link and are not saved at that step.
+
+There are also [wedding invitation prompts to copy](https://invitesaathi.com/wedding-invitation-prompts) for ChatGPT and Claude.
 
 ![Using Invitesaathi from Claude and ChatGPT](screenshots/assistant.jpg)
 
@@ -171,6 +191,19 @@ A picture of a card cannot collect replies. A link can. Here is a message you ca
 > Namaste Mama ji, with the blessings of our families, we are happy to invite you to the wedding of Rohan and Meera. Please open your invitation here and tell us which functions you can attend.
 
 More in the [WhatsApp wedding invitation guide](https://invitesaathi.com/whatsapp-wedding-invitation).
+
+## Wishes on every function
+
+On the morning of each function, couples with a live website get a congratulations email made for that day: Haldi in yellow, Mehendi in green, Sangeet in plum, the wedding in red and the reception in midnight blue. Other family rituals get their own greeting with their own name.
+
+## Safe and simple
+
+| | |
+|---|---|
+| **Sign in your way** | Mobile number with a code, or Google. No password to remember |
+| **Sign-in alerts** | An email with the device, place and time, and a page to sign out any device |
+| **No OTP or PIN requests** | We never ask for your OTP, UPI PIN or card number |
+| **Your data** | Ask for it to be deleted from your account |
 
 ## The big picture
 
@@ -231,6 +264,20 @@ Yes. Your first website and its guest list stay as they are.
 
 **Which languages work?**
 English and Hindi today, with names in a second script. Other Indian languages are not available yet.
+
+More answers on the [questions page](https://invitesaathi.com/faq).
+
+## What people search for, and where to go
+
+| Looking for | Start here |
+|---|---|
+| Digital wedding invitation or e-invite for an Indian wedding | [invitesaathi.com](https://invitesaathi.com) |
+| Wedding invitation website with RSVP | [Designs](https://invitesaathi.com/designs) |
+| WhatsApp wedding invitation with a separate link for each family | [WhatsApp invitation](https://invitesaathi.com/whatsapp-wedding-invitation) |
+| Free wedding invitation website | [What is free](https://invitesaathi.com/free-wedding-invitation-website) |
+| Wedding invitation website price in India | [Price](https://invitesaathi.com/pricing) |
+| AI wedding invitation maker for ChatGPT and Claude | [AI maker](https://invitesaathi.com/ai-wedding-invitation-maker) |
+| Haldi, Mehendi, Sangeet and reception invitation | [Categories](https://invitesaathi.com/categories) |
 
 ## The story
 
